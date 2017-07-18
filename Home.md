@@ -10,7 +10,6 @@ G-Engin uses
 
 ```autoit
 #include "GEngin.au3"
-#include <GUIConstantsEx.au3>
 
 ; This is to get mouse position relatively to the window, not to the screen (by default)
 Opt("MouseCoordMode", 2)
