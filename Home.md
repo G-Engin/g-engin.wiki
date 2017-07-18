@@ -19,7 +19,7 @@ Global $scrW = 800, $scrH = 600
 _GEng_Start("MyGame", $scrW, $scrH)
 
 Do
-    _GEng_ScrFlush(0xFFFFFFFF)	
+    _GEng_ScrFlush($GEng_Color_White)	
     ; ---
 
         ; your code
