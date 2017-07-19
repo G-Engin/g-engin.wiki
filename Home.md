@@ -44,3 +44,5 @@ Starting G-Engin systems, opening a render window, geting the FPS...  (System)
 
 # Geometry Functions
 Very usefull in 2D games (distances, angles, vectors...)  (Geometry functions)
+
+# **[Quick Start >](../Quick-Start)**
