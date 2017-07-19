@@ -6,31 +6,6 @@ G-Engin uses
 * Sounds: BASS
 * Physics: Custom tiny engin of mine
 
-# Basic Structure
-
-```autoit
-#include "GEngin.au3"
-
-; This is to get mouse position relatively to the window, not to the screen (by default)
-Opt("MouseCoordMode", 2)
-
-Global $scrW = 800, $scrH = 600
-
-_GEng_Start("MyGame", $scrW, $scrH)
-
-Do
-    _GEng_ScrFlush($GEng_Color_White)	
-    ; ---
-
-        ; your code
-
-    ; ---
-    _GEng_ScrUpdate()
-Until GuiGetMsg() = $GUI_EVENT_CLOSE 
-
-_GEng_Shutdown()
-```
-
 # Objects
 G-Engin is based on some basic objects (really, they are arrays)
 
