@@ -1,9 +1,9 @@
 # Summary
-G-Engin is a simple and complet 2D game developpement UDF for AutoIt3!
-It is intended for fast and headache-less game creation, because it takes care for you about all technical aspects of graphics, sounds and physics
+G-Engin is a simple and complete AutoIt UDF for 2D game development and is designed to create quick and headache-free games because the management of all technical aspects of graphics, sounds and physics are provided by the UDF.
+
 G-Engin uses
-* For graphics: GDI+
-* Sounds: BASS
+* For graphics: [GDI+](https://www.autoitscript.com/autoit3/docs/libfunctions/GDIPlus%20Graphics%20Management.htm)
+* Sounds: [BASS](https://www.autoitscript.com/forum/topic/83481-bass-function-library-sound-and-music-functions)
 * Physics: Custom tiny engin of mine
 
 # Objects
