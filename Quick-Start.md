@@ -1,7 +1,7 @@
 # Introduction
 Before starting to create your games you need to know the basic structure that is used in the development of any type of game with G-Engin.
 
-So [download](#TODO) it and let's go!
+So [download](https://github.com/G-Engin/g-engin/releases) it and let's go!
 
 # Project Folder Structure
 This is the basic folder structure for your project.
