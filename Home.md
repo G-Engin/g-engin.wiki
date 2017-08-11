@@ -11,8 +11,8 @@ G-Engin is based on some basic objects (really, they are arrays)
 
 # Image
 Is a basic texture that can be linked with a **Sprite** object.
-You can load several pictures format into an Image Object (bmp, gif, jpg, png, tiff, emf), you can also load only a part (Rectangle) of a picture into an Image Object.  **See** [_GEng_ImageLoad](https://github.com/G-Engin/g-engin/blob/g-engine/GEngin/GEng_Image.au3#L33-L76)
-Finally, you can load a binary string representing a picture file, this is usefull to embeed your ressources in your script without the need to extract them on the hard drive.  **See** [_GEng_ImageLoadStream](https://github.com/G-Engin/g-engin/blob/g-engine/GEngin/GEng_Image.au3#L78-L166)
+You can load several pictures format into an Image Object (bmp, gif, jpg, png, tiff, emf), you can also load only a part (Rectangle) of a picture into an Image Object.  See [_GEng_ImageLoad](https://github.com/G-Engin/g-engin/blob/g-engine/GEngin/GEng_Image.au3#L33-L76)
+Finally, you can load a binary string representing a picture file, this is usefull to embeed your ressources in your script without the need to extract them on the hard drive.  See [_GEng_ImageLoadStream](https://github.com/G-Engin/g-engin/blob/g-engine/GEngin/GEng_Image.au3#L78-L166)
 
 # Sprite
 [_GEng_Sprite_Create](https://github.com/G-Engin/g-engin/blob/g-engine/GEngin/GEng_Sprite.au3#L53-L85) is the main object of G-Engin, it is a advanced 2D Sprite with
